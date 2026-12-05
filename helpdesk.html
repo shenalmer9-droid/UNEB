@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help Desk | UNEB Candidate Suport Portal</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="container">
+
+            <h1>UNEB UACE 2026 Candidate Support Portal</h1>
+            <p class="tagline">
+                Clear Examination Information for candidates, parents and schools
+            </p>
+
+            <nav aria-label="Main Navigation">
+                 <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="timetable.html">Timetable</a></li>
+                    <li><a href="helpdesk.html" aria-current="page">Help Desk</a></li>
+                    <li><a href="malpractice.html">Malpractice Guidance</a></li>
+                </ul>
+            </nav>
+
+        </div>
+
+    </header>
+    <main class="container">
+        <section class="card">
+
+            <h2>Candidate and Parent Enquiry Form</h2>
+
+            <p>
+                Complete the form below with accurate information. Fields marked with * are complusory
+            </p>
+
+            <form action="#" method="post">
+
+                <label for="fullname">Full Name *</label>
+                <input type="text" id="fullname"
+                    name="fullname" required>
+
+                   <label for="email">Email Address *</label>
+                <input type="email" id="email"
+                       name="email" required>
+
+                <label for="telephone">Telephone Number *</label>
+                <input type="tel" id="telephone"
+                       name="telephone" required>
+
+                <label for="index">UACE Index Number *</label>
+                <input type="text" id="index"
+                       name="index"
+                       placeholder="UACE/2026/123456"
+                       pattern="UACE/2026/[0-9]{6}"
+                        title="Enter UACE/2026/ followed by six digits"
+                       required>
+
+                <label for="district">District *</label>
+
+                <select id="district" name="district" required>
+
+                    <option value="">-- Select your district --</option>
+                    <option value="Kampala">Kampala</option>
+                    <option value="Wakiso">Wakiso</option>
+                    <option value="Gulu">Gulu</option>
+                    <option value="Mbarara">Mbarara</option>
+                    <option value="Mbale">Mbale</option>
+                    <option value="Lira">Lira</option>
+
+                </select>
+
+                  <fieldset>
+
+                    <legend>You are contacting us as *</legend>
+
+                    <label class="choice">
+                        <input type="radio" name="person"
+                               value="Candidate" required>
+                        Candidate
+                    </label>
+
+                    <label class="choice">
+                        <input type="radio" name="person"
+                               value="Parent">
+                        Parent
+                    </label>
+
+                     <label class="choice">
+                        <input type="radio" name="person"
+                               value="School">
+                        School
+                    </label>
+
+                </fieldset>
+
+                   <fieldset>
+
+                    <legend>Topic of Enquiry</legend>
+
+                    <label class="choice">
+                        <input type="checkbox" name="topic"
+                               value="Timetable">
+                        Examination Timetable
+                    </label>
+
+                    <label class="choice">
+                        <input type="checkbox" name="topic"
+                               value="Materials">
+                        Permitted Examination Materials
+                    </label>
+
+                     <label class="choice">
+                        <input type="checkbox" name="topic"
+                               value="Malpractice">
+                        Reporting Examination Malpractice
+                    </label>
+
+                    <label class="choice">
+                        <input type="checkbox" name="topic"
+                               value="Other">
+                        Other
+                    </label>
+
+                   </fieldset>
+
+                   <label for="message">Your Message *</label>
+
+                   <textarea id="message" name="message"
+                   required></textarea>
+
+                   <button type="submit" class="submit-button">
+                    Submit
+                   </button>
+
+
+
+
+            </form>
+
+               <p>
+                For additional information, visit the official UNEB website.
+            </p>
+
+            <a class="button-link"
+               href="https://uneb.ac.ug"
+               target="_blank"
+               rel="noopener noreferrer">
+                UNEB SITE
+            </a>
+
+        </section>
+
+    </main>
+      <footer class="site-footer">
+        <div class="container">
+
+            <p>UNEB, Ntinda Industrial Area, Kampala, Uganda.</p>
+
+            <p>&copy; 2026 UNEB UACE Candidate Support Portal.</p>
+
+        </div>
+    </footer>
+    
+</body>
+</html>
